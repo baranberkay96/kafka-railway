@@ -1,4 +1,4 @@
-# TEMPLATE: Apache Kafka 4.4 with Kafbat UI
+# TEMPLATE: Apache Kafka with Kafbat UI
 
 Composer spec. `template.json` is the machine-readable copy.
 
